@@ -31,7 +31,10 @@ export default function Home() {
             </ul>
           </div>
           <div className="hero-media reveal">
-            <img src="https://zynergymanagement.com/wp-content/uploads/2017/08/slide2_1.jpg" alt="Zynergy Management office" />
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem", width: "100%" }}>
+              <img src="https://zynergymanagement.com/wp-content/uploads/2017/08/slide2_1.jpg" alt="Zynergy Management office" style={{ width: "100%", borderRadius: "20px", objectFit: "cover" }} />
+              <img src="https://zynergymanagement.com/wp-content/uploads/2017/08/david-1.jpg" alt="David Adewuyi, Director of Finance" style={{ width: "100%", borderRadius: "20px", objectFit: "cover" }} />
+            </div>
             <div className="hero-badge">
               <strong>Free Consulting</strong>
               <span>Book a 30-minute discovery call — no obligation.</span>
