@@ -33,7 +33,7 @@ export default function Home() {
             </ul>
           </div>
           <div className="hero-media reveal">
-            <img src={sliderImage} alt="Zynergy Management office" style={{ width: "100%", borderRadius: "20px", objectFit: "cover" }} />
+            <img src={sliderImage} alt="Zynergy Management office" style={{ width: "100%", height: "auto", objectFit: "contain", borderRadius: "20px" }} />
             <div className="hero-badge">
               <strong>Free Consulting</strong>
               <span>Book a 30-minute discovery call — no obligation.</span>
