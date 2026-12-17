@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <>
       <section className="hero reveal">
-        <div className="container hero-grid">
+        <div className="container hero-grid" style={{ gridTemplateColumns: "0.85fr 1.15fr" }}>
           <div className="hero-copy reveal">
             <span className="eyebrow">Your financial partner</span>
             <h1>Your Financial Future, Our <em>Expertise</em></h1>
