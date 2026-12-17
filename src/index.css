@@ -140,9 +140,9 @@ a:hover, a:focus { text-decoration: underline }
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
 }
-.card { flex: 0 0 auto; width: min(30%, 260px); background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.8rem; box-shadow: 0 4px 14px rgba(11,31,58,.04); transition: transform .25s, box-shadow .25s }
+.card { flex: 0 0 auto; width: min(30%, 260px); background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.8rem; box-shadow: 0 4px 14px rgba(11,31,58,.04); transition: transform .25s, box-shadow .25s; min-height: 380px; display: flex; flex-direction: column }
 .card:hover { transform: translateY(-4px); box-shadow: var(--shadow) }
-.cards:not(.marquee) { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem }
+.cards:not(.marquee) { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem }
 .card .icon { width: 52px; height: 52px; border-radius: 14px; background: var(--bg-teal-soft); display: grid; place-items: center; margin-bottom: 1.1rem }
 .card .icon svg { width: 26px; height: 26px; stroke: var(--teal-dark) }
 .card h3 { font-size: 1.18rem; color: var(--navy); margin-bottom: .55rem }
@@ -150,7 +150,7 @@ a:hover, a:focus { text-decoration: underline }
 .card ul { list-style: none; color: var(--ink); font-size: .9rem }
 .card ul li { padding-left: 1.2rem; position: relative; margin-bottom: .3rem }
 .card ul li::before { content: "—"; position: absolute; left: 0; color: var(--gold); font-weight: 700 }
-.card .card-link { font-weight: 700; font-size: .92rem }
+.card .card-link { font-weight: 700; font-size: .92rem; margin-top: auto }
 .featured { margin-top: 2.5rem; background: var(--navy); border-radius: var(--radius); padding: 2.2rem; color: #fff }
 .featured h3 { font-size: 1.5rem; margin-bottom: 1.2rem }
 .chips { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none }
