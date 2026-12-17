@@ -71,42 +71,46 @@ export default function Home() {
             <h2>Comprehensive Financial Solutions</h2>
             <p>Tailored financial solutions for businesses, communities, and individuals — from bookkeeping to strategic tax planning.</p>
           </div>
-          <div className="cards">
-            <Card
-              icon={<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="2" width="18" height="20" rx="2" ry="2" /><line x1="16" y1="2" x2="16" y2="6" /><line x1="8" y1="2" x2="8" y2="6" /><line x1="3" y1="10" x2="21" y2="10" /></svg>}
-              title="Financial Management"
-              desc="Bookkeeping, detailed financial reports, strategic budgeting and cash flow forecasts to empower informed decision-making."
-              items={["Bookkeeping & record keeping", "Financial statements", "Strategic budgeting", "Financial projections", "Cash flow forecasts"]}
-              to="/services"
-            />
-            <Card
-              icon={<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>}
-              title="First Nation Management Services"
-              desc="Co-management, account reconciliation, Indigenous Service Canada reporting, grant writing and budgeting."
-              items={["Co-management strategies", "Account reconciliation", "ISC reporting", "Grant writing", "Budgeting & staff training"]}
-              to="/services"
-            />
-            <Card
-              icon={<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>}
-              title="Tax Services"
-              desc="Strategic tax planning, precise tax return filing and expert tax management navigating complex Canadian tax laws."
-              items={["Strategic tax planning", "Returns filing", "Tax management", "Liability minimization", "Returns maximization"]}
-              to="/services"
-            />
-            <Card
-              icon={<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="18" y1="20" x2="18" y2="4" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="6" y1="20" x2="6" y2="4" /></svg>}
-              title="Business Consulting"
-              desc="Expert advisory guidance, business registration, risk management and comprehensive services tailored to individual needs."
-              items={["Business registration", "Risk management", "Strategic planning", "Compliance advisory", "Growth strategies"]}
-              to="/services"
-            />
-            <Card
-              icon={<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>}
-              title="Operational Support"
-              desc="Process design, internal control evaluation, system implementation, training and accounting system design."
-              items={["Process design", "Internal controls", "System implementation", "Training & support", "Accounting systems"]}
-              to="/services"
-            />
+          <div className="cards marquee">
+            {[
+              {
+                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="2" width="18" height="20" rx="2" ry="2" /><line x1="16" y1="2" x2="16" y2="6" /><line x1="8" y1="2" x2="8" y2="6" /><line x1="3" y1="10" x2="21" y2="10" /></svg>,
+                title: "Financial Management",
+                desc: "Bookkeeping, detailed financial reports, strategic budgeting and cash flow forecasts to empower informed decision-making.",
+                items: ["Bookkeeping & record keeping", "Financial statements", "Strategic budgeting", "Financial projections", "Cash flow forecasts"],
+                to: "/services"
+              },
+              {
+                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>,
+                title: "First Nation Management Services",
+                desc: "Co-management, account reconciliation, Indigenous Service Canada reporting, grant writing and budgeting.",
+                items: ["Co-management strategies", "Account reconciliation", "ISC reporting", "Grant writing", "Budgeting & staff training"],
+                to: "/services"
+              },
+              {
+                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>,
+                title: "Tax Services",
+                desc: "Strategic tax planning, precise tax return filing and expert tax management navigating complex Canadian tax laws.",
+                items: ["Strategic tax planning", "Returns filing", "Tax management", "Liability minimization", "Returns maximization"],
+                to: "/services"
+              },
+              {
+                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="18" y1="20" x2="18" y2="4" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="6" y1="20" x2="6" y2="4" /></svg>,
+                title: "Business Consulting",
+                desc: "Expert advisory guidance, business registration, risk management and comprehensive services tailored to individual needs.",
+                items: ["Business registration", "Risk management", "Strategic planning", "Compliance advisory", "Growth strategies"],
+                to: "/services"
+              },
+              {
+                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>,
+                title: "Operational Support",
+                desc: "Process design, internal control evaluation, system implementation, training and accounting system design.",
+                items: ["Process design", "Internal controls", "System implementation", "Training & support", "Accounting systems"],
+                to: "/services"
+              }
+            ].flatMap(c => [c, c]).map((c, i) => (
+              <Card key={c.title + i} {...c} />
+            ))}
           </div>
           <div className="featured reveal">
             <h3>Featured Services</h3>
