@@ -1,3 +1,5 @@
+import sliderImage from "../assets/images/slide1.png";
+
 const Card = ({ icon, title, desc, items, to }: { icon: any; title: string; desc: string; items: string[]; to: string }) => (
   <section className="card reveal">
     <div className="icon">{icon}</div>
@@ -32,7 +34,7 @@ export default function Home() {
           </div>
           <div className="hero-media reveal">
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "1rem", width: "100%" }}>
-              <img src="https://zynergymanagement.com/wp-content/uploads/2017/08/slide2_1.jpg" alt="Zynergy Management office" style={{ width: "100%", borderRadius: "20px", objectFit: "cover" }} />
+              <img src={sliderImage} alt="Zynergy Management office" style={{ width: "100%", borderRadius: "20px", objectFit: "cover" }} />
               <img src="https://zynergymanagement.com/wp-content/uploads/2017/08/david-1.jpg" alt="David Adewuyi, Director of Finance" style={{ width: "100%", borderRadius: "20px", objectFit: "cover" }} />
             </div>
             <div className="hero-badge">
