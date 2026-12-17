@@ -1,4 +1,11 @@
-import sliderImage from "../assets/images/slide1.png";
+import slide1 from "../assets/images/slide1.png";
+import fin from "../assets/images/financial-management.jpg";
+import first from "../assets/images/first-nation-management-service.jpg";
+import tax from "../assets/images/tax-services.jpg";
+import consult from "../assets/images/business-consulting.jpg";
+import ops from "../assets/images/operational-support.jpg";
+
+const slides = [slide1, fin, first, tax, consult, ops];
 
 const Card = ({ icon, title, desc, items, to }: { icon: any; title: string; desc: string; items: string[]; to: string }) => (
   <section className="card reveal">
@@ -14,6 +21,11 @@ export default function Home() {
   return (
     <>
       <section className="hero reveal">
+        <div className="hero-slider">
+          {slides.map((src, i) => (
+            <div key={i} className="hero-slide" style={{ backgroundImage: `url(${src})` }} />
+          ))}
+        </div>
         <div className="container hero-grid">
           <div className="hero-copy reveal">
             <span className="eyebrow">Your financial partner</span>
@@ -33,7 +45,6 @@ export default function Home() {
             </ul>
           </div>
           <div className="hero-media reveal">
-            <img src={sliderImage} alt="Zynergy Management office" style={{ width: "100%", height: "auto", objectFit: "contain", borderRadius: "20px" }} />
             <div className="hero-badge">
               <strong>Free Consulting</strong>
               <span>Book a 30-minute discovery call — no obligation.</span>
