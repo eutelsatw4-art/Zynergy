@@ -53,8 +53,9 @@ a:hover, a:focus { text-decoration: underline }
 .logo-text { line-height: 1.15 }
 .logo-text strong { display: block; font-size: 1.25rem; letter-spacing: .02em }
 .logo-text span { display: block; font-size: .68rem; letter-spacing: .22em; text-transform: uppercase; color: var(--teal-dark); font-weight: 700 }
+.main-nav { display: block }
 .main-nav ul { list-style: none; display: flex; gap: .25rem }
-.main-nav a { color: var(--ink); font-weight: 600; padding: .6rem .9rem; border-radius: 999px }
+.main-nav a { color: var(--ink); font-weight: 600; padding: .6rem .9rem; border-radius: 999px; cursor: pointer; position: relative; z-index: 10 }
 .main-nav a:hover { text-decoration: none; background: var(--bg-teal-soft) }
 .main-nav a.active { color: var(--teal-dark); background: var(--bg-teal-soft) }
 .main-nav.open { display: block; position: absolute; top: 100%; left: 0; right: 0; background: #fff; border-bottom: 1px solid var(--line); box-shadow: var(--shadow) }
