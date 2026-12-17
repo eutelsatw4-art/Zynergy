@@ -107,6 +107,20 @@ export default function Home() {
                 desc: "Process design, internal control evaluation, system implementation, training and accounting system design.",
                 items: ["Process design", "Internal controls", "System implementation", "Training & support", "Accounting systems"],
                 to: "/services"
+              },
+              {
+                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 2c-3.87 0-7 3.13-7 7s3.13 7 7 7 7-3.13 7-7-3.13-7-7-7z"/><path d="M9 11l3 3 4-4"/><path d="M18 11l-3 3-4-4"/></svg>,
+                title: "Retirement Planning",
+                desc: "Comprehensive retirement strategies, pension planning, and long-term financial security planning.",
+                items: ["Retirement strategies", "Pension planning", "Long-term security", "401k advisory", "IRA planning"],
+                to: "/services"
+              },
+              {
+                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.89"/></svg>,
+                title: "Estate Planning",
+                desc: "Will preparation, trust creation, and estate distribution planning for your legacy.",
+                items: ["Will preparation", "Trust creation", "Estate distribution", "Legacy planning", "Probate support"],
+                to: "/services"
               }
             ].flatMap(c => [c, c]).map((c, i) => (
               <Card key={c.title + i} {...c} />
