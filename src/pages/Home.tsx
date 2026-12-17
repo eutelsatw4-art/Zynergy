@@ -18,7 +18,7 @@ export default function Home() {
         </div>
         <div className="container hero-grid">
           <div className="hero-copy reveal">
-            <span className="eyebrow">Your financial partner</span>
+            <span className="eyebrow shimmer">Your financial partner</span>
             <h1>Your Financial Future, Our <em>Expertise</em></h1>
             <p className="lead">Discover unparalleled financial solutions at Zynergy Management Group. From tax management to First Nation co-management, our expert team ensures your business succeeds at every step.</p>
             <div className="hero-actions">
@@ -34,8 +34,8 @@ export default function Home() {
               <li>Strategic budgeting &amp; projections</li>
             </ul>
           </div>
-          <div className="hero-media reveal">
-            <div className="hero-badge">
+          <div className="hero-media reveal float">
+            <div className="hero-badge float">
               <strong>Free Consulting</strong>
               <span>Book a 30-minute discovery call — no obligation.</span>
             </div>
@@ -46,10 +46,10 @@ export default function Home() {
       <section className="stats reveal">
         <div className="container">
           <div className="stats-grid">
-            <div className="stat"><div className="num">10</div><div className="lbl">All Employees</div></div>
-            <div className="stat"><div className="num">100</div><div className="lbl">Happy Clients</div></div>
-            <div className="stat"><div className="num">100</div><div className="lbl">Satisfaction</div></div>
-            <div className="stat"><div className="num">100</div><div className="lbl">Cases Completed</div></div>
+            <div className="stat"><div className="num pop-in">10</div><div className="lbl">All Employees</div></div>
+            <div className="stat"><div className="num pop-in">100</div><div className="lbl">Happy Clients</div></div>
+            <div className="stat"><div className="num pop-in">100</div><div className="lbl">Satisfaction</div></div>
+            <div className="stat"><div className="num pop-in">100</div><div className="lbl">Cases Completed</div></div>
           </div>
         </div>
       </section>
@@ -88,7 +88,7 @@ export default function Home() {
                 desc: "Comprehensive analysis and presentation of financial data."
               }
             ].map((s, i) => (
-              <div className="featured-item reveal" key={s.title} style={{ animationDelay: `${i * 0.1}s` }}>
+              <div className="featured-item reveal pop-in" key={s.title} style={{ animationDelay: `${i * 0.15}s` }}>
                 <h3>{s.title}</h3>
                 <p>{s.desc}</p>
               </div>
@@ -124,7 +124,7 @@ export default function Home() {
           <h2>Ready to Take Your Business to New Heights?</h2>
           <p>We look forward to getting to know you and helping your business reach new levels.</p>
         </div>
-        <a href="/contact" className="btn btn-sm">Request a Consultation</a>
+        <a href="/contact" className="btn btn-sm pulse">Request a Consultation</a>
       </section>
     </>
   )

@@ -75,11 +75,37 @@ a:hover, a:focus { text-decoration: underline }
 .nav-toggle { display: none; background: none; border: 0; cursor: pointer; padding: .5rem }
 
 /* Reveal */
-.reveal { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s ease }
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease }
 .reveal.visible { opacity: 1; transform: none }
+
+/* Float */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.float { animation: float 6s ease-in-out infinite }
+
+/* Shimmer */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.shimmer {
+  background: linear-gradient(90deg, rgba(255,255,255,.06), rgba(255,255,255,.18), rgba(255,255,255,.06));
+  background-size: 200% auto;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+/* Scale on entry */
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(.92) translateY(10px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+.pop-in { animation: popIn .5s ease forwards }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto }
   .reveal { opacity: 1; transform: none; transition: none }
+  .float, .shimmer, .pop-in { animation: none !important }
   * { transition: none !important }
 }
 
@@ -124,6 +150,8 @@ a:hover, a:focus { text-decoration: underline }
 .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; padding: 2.2rem 0; text-align: center }
 .stat .num { font-size: 2.4rem; color: var(--navy); font-weight: 700 }
 .stat .lbl { color: var(--muted); font-size: .88rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 600 }
+.stat { transition: transform .3s ease, box-shadow .3s ease }
+.stat:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(11,31,58,.08) }
 
 /* Layout */
 .section { padding: 4.5rem 0 }
@@ -234,6 +262,16 @@ input:focus, select:focus, textarea:focus { border-color: var(--teal); outline: 
 .form-note { font-size: .85rem; color: var(--muted) }
 .form-success { display: none; background: var(--bg-teal-soft); border: 1px solid var(--teal); color: var(--teal-dark); padding: 1rem 1.25rem; border-radius: 10px; font-weight: 600 }
 .form-success.show { display: block }
+
+/* Pulse */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .7; }
+}
+.pulse { animation: pulse 2.5s ease-in-out infinite }
+
+/* CTA band button subtle glow */
+.cta-band .btn:hover { box-shadow: 0 0 20px rgba(14,124,123,.35) }
 
 /* Footer */
 .site-footer { background: var(--navy); color: #b9c8d9; margin-top: 0 }
