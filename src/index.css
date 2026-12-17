@@ -46,9 +46,7 @@ a:hover, a:focus { text-decoration: underline }
 .logo { display: flex; align-items: center; gap: .8rem; color: var(--navy); text-decoration: none }
 .logo:hover { text-decoration: none }
 .logo-mark {
-  width: 48px; height: 48px; flex: 0 0 48px; border-radius: 12px;
-  background: linear-gradient(135deg, var(--navy), var(--teal)); color: #fff;
-  display: grid; place-items: center; font-weight: 700; font-size: 1.45rem
+  width: auto; height: 44px; border-radius: 8px;
 }
 .logo-text { line-height: 1.15 }
 .logo-text strong { display: block; font-size: 1.25rem; letter-spacing: .02em }

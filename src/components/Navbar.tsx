@@ -19,6 +19,8 @@ const CloseIcon = () => (
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
 )
 
+import logoMain from "../assets/images/logo_main.png";
+
 export default function Navbar({ activePath, onNavigate }: { activePath: string; onNavigate: (e: React.MouseEvent<HTMLAnchorElement>, to: string) => void }) {
   const [open, setOpen] = useState(false)
   const links = [
@@ -33,7 +35,7 @@ export default function Navbar({ activePath, onNavigate }: { activePath: string;
     <header className="site-header">
       <div className="container header-inner">
         <a href="/" className="logo" onClick={(e) => onNavigate(e, "/")}>
-          <div className="logo-mark">ZM</div>
+          <img className="logo-mark" src={logoMain} alt="Zynergy logo" />
           <div className="logo-text">
             <strong>Zynergy Management Group</strong>
             <span>Accounting &amp; Financial Solutions</span>
