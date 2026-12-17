@@ -68,6 +68,23 @@ export default function Contact() {
           </div>
         </div>
       </section>
+
+      <section className="section reveal">
+        <div className="container">
+          <div className="map-container">
+            <iframe
+              src="https://www.google.com/maps?q=138+Charbonneau+Crescent,+Winnipeg,+MB+R3X1C1&output=embed"
+              width="100%"
+              height="400"
+              style={{ border: 0, borderRadius: "var(--radius)" }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Zynergy Management Group Location"
+            />
+          </div>
+        </div>
+      </section>
     </>
   )
 }

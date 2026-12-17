@@ -1,4 +1,4 @@
-export default function Footer() {
+export default function Footer({ onNavigate }: { onNavigate?: (to: string) => void }) {
   const year = new Date().getFullYear()
   const links = [
     { to: "/", label: "Home" },
@@ -17,6 +17,13 @@ export default function Footer() {
     { to: "#", label: "Mon&ndash;Fri 9:00&ndash;17:00; Sat 11:00&ndash;16:00" },
   ]
 
+  const handleLink = (e: React.MouseEvent, to: string) => {
+    if (onNavigate && to.startsWith("/")) {
+      e.preventDefault()
+      onNavigate(to)
+    }
+  }
+
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
@@ -28,7 +35,7 @@ export default function Footer() {
           <h3>Useful Links</h3>
           <ul>
             {links.map((l) => (
-              <li key={l.to}><a href={l.to}>{l.label}</a></li>
+              <li key={l.to}><a href={l.to} onClick={(e) => handleLink(e, l.to)}>{l.label}</a></li>
             ))}
           </ul>
         </div>

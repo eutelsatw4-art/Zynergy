@@ -21,7 +21,7 @@ const CloseIcon = () => (
 
 import logoMain from "../assets/images/logo_main.png";
 
-export default function Navbar({ activePath, onNavigate }: { activePath: string; onNavigate: (e: React.MouseEvent<HTMLAnchorElement>, to: string) => void }) {
+export default function Navbar({ activePath, onNavigate }: { activePath: string; onNavigate: (to: string) => void }) {
   const [open, setOpen] = useState(false)
   const links = [
     { to: "/", label: "Home" },
@@ -31,10 +31,24 @@ export default function Navbar({ activePath, onNavigate }: { activePath: string;
     { to: "/contact", label: "Contact" },
   ]
 
+  const handleNavClick = (e: React.MouseEvent, to: string) => {
+    e.preventDefault()
+    onNavigate(to)
+  }
+
   return (
     <header className="site-header">
+      <div className="topbar">
+        <div className="container topbar-inner">
+          <span className="t-item"><PhoneIcon /> <a href="tel:+1204510566">+1 204 510 566</a></span>
+          <span className="t-item"><MailIcon /> <a href="mailto:info@zynergymanagement.com">info@zynergymanagement.com</a></span>
+          <span className="t-item"><MapPinIcon /> 138 Charbonneau Cres., Winnipeg, MB</span>
+          <span className="t-item t-hours"><ClockIcon /> Mon&ndash;Fri 9:00&ndash;17:00, Sat 11:00&ndash;16:00</span>
+        </div>
+      </div>
+
       <div className="container header-inner">
-        <a href="/" className="logo" onClick={(e) => onNavigate(e, "/")}>
+        <a href="/" className="logo" onClick={(e) => handleNavClick(e, "/")}>
           <img className="logo-mark" src={logoMain} alt="Zynergy logo" />
           <div className="logo-text">
             <strong>Zynergy Management Group</strong>
@@ -49,7 +63,7 @@ export default function Navbar({ activePath, onNavigate }: { activePath: string;
                 <a
                   href={l.to}
                   className={activePath === l.to ? "active" : ""}
-                  onClick={(e) => onNavigate(e, l.to)}
+                  onClick={(e) => handleNavClick(e, l.to)}
                 >
                   {l.label}
                 </a>
@@ -59,21 +73,12 @@ export default function Navbar({ activePath, onNavigate }: { activePath: string;
         </nav>
 
         <div className="header-cta">
-          <button className="btn btn-sm btn-gold" onClick={() => onNavigate({ preventDefault: () => {} } as any, "/contact")}>
+          <button className="btn btn-sm btn-gold" onClick={(e) => handleNavClick(e, "/contact")}>
             Free Consultation
           </button>
           <button className="nav-toggle" aria-expanded={open} onClick={() => setOpen(!open)}>
             {open ? <CloseIcon /> : <MenuIcon />}
           </button>
-        </div>
-      </div>
-
-      <div className="topbar">
-        <div className="container topbar-inner">
-          <span className="t-item"><PhoneIcon /> <a href="tel:+1204510566">+1 204 510 566</a></span>
-          <span className="t-item"><MailIcon /> <a href="mailto:info@zynergymanagement.com">info@zynergymanagement.com</a></span>
-          <span className="t-item"><MapPinIcon /> 138 Charbonneau Cres., Winnipeg, MB</span>
-          <span className="t-item t-hours"><ClockIcon /> Mon&ndash;Fri 9:00&ndash;17:00, Sat 11:00&ndash;16:00</span>
         </div>
       </div>
     </header>

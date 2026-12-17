@@ -39,13 +39,18 @@ export default function App() {
       },
       { threshold: 0.1 }
     )
-    document.querySelectorAll(".reveal").forEach((el) => obs.observe(el))
+    
+    // Small delay to ensure DOM is updated after navigation
+    const timeout = setTimeout(() => {
+      document.querySelectorAll(".reveal").forEach((el) => obs.observe(el))
+    }, 50)
 
     return () => {
       window.removeEventListener("popstate", onPop)
       obs.disconnect()
+      clearTimeout(timeout)
     }
-  }, [])
+  }, [path])
 
   const navigate = (to: string) => {
     window.history.pushState({}, "", to)
@@ -53,8 +58,7 @@ export default function App() {
     window.scrollTo(0, 0)
   }
 
-  const handleLink = (e: React.MouseEvent<HTMLAnchorElement>, to: string) => {
-    e.preventDefault()
+  const handleLink = (to: string) => {
     navigate(to)
   }
 
@@ -64,7 +68,7 @@ export default function App() {
     <div className="app">
       <Navbar activePath={path} onNavigate={handleLink} />
       <main className="main"><Page /></main>
-      <Footer />
+      <Footer onNavigate={handleLink} />
     </div>
   )
 }

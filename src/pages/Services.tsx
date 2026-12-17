@@ -62,20 +62,10 @@ export default function Services() {
       <section className="section-soft reveal">
         <div className="container">
           <div className="section-head">
-            <span className="kicker">Featured Services</span>
-            <h2>Quick-Start Offerings</h2>
+            <span className="kicker">Our Process</span>
+            <h2>How We Work With You</h2>
           </div>
-          <div className="featured">
-            <div className="chips">
-              <li>Financial Projections</li>
-              <li>Tax Planning</li>
-              <li>Business Registration</li>
-              <li>Account Reconciliation</li>
-              <li>Advisory Services</li>
-              <li>Financial Reports</li>
-            </div>
-          </div>
-          <div className="steps" style={{ marginTop: "2.5rem" }}>
+          <div className="steps">
             {[
               ["Discovery", "We learn about your business, goals and financial challenges."],
               ["Analysis", "We review your records and identify opportunities and risks."],
