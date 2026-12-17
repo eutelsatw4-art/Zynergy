@@ -111,8 +111,9 @@ a:hover, a:focus { text-decoration: underline }
 .hero h1 em { font-style: normal; color: var(--gold) }
 .hero p.lead { color: #c7d3e0; font-size: 1.2rem; max-width: 42rem; margin-bottom: 2.5rem; line-height: 1.7 }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 2.5rem }
-.hero-points { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: .8rem 1.75rem; color: #e6eef6; font-size: 1rem; font-weight: 500 }
-.hero-points li::before { content: "✓"; color: var(--gold); font-weight: 800; margin-right: .6rem }
+.hero-points { list-style: none; display: flex; flex-direction: column; gap: .7rem; color: #e6eef6; font-size: 1rem; font-weight: 500 }
+.hero-points li { display: flex; align-items: center; gap: .8rem }
+.hero-points li::before { content: "✓"; color: var(--gold); font-weight: 800; font-size: 1.1rem }
 .hero-media { position: relative }
 .hero-badge { position: absolute; right: -1.4rem; bottom: -1.4rem; background: rgba(255,255,255,.15); backdrop-filter: blur(10px); color: #fff; border: 1px solid rgba(255,255,255,.3); border-radius: 16px; padding: 1.25rem 1.5rem; box-shadow: var(--shadow); max-width: 300px; z-index: 10 }
 .hero-badge strong { display: block; font-size: 1.6rem; color: var(--gold) }
@@ -140,17 +141,26 @@ a:hover, a:focus { text-decoration: underline }
   0% { transform: translateX(0); }
   100% { transform: translateX(-50%); }
 }
-.card { flex: 0 0 auto; width: min(30%, 260px); background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.8rem; box-shadow: 0 4px 14px rgba(11,31,58,.04); transition: transform .25s, box-shadow .25s; min-height: 380px; display: flex; flex-direction: column }
+.card { flex: 0 0 auto; width: min(30%, 260px); background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; box-shadow: 0 4px 14px rgba(11,31,58,.04); transition: transform .25s, box-shadow .25s; min-height: auto; display: flex; flex-direction: column }
 .card:hover { transform: translateY(-4px); box-shadow: var(--shadow) }
 .cards:not(.marquee) { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem }
-.card .icon { width: 52px; height: 52px; border-radius: 14px; background: var(--bg-teal-soft); display: grid; place-items: center; margin-bottom: 1.1rem }
-.card .icon svg { width: 26px; height: 26px; stroke: var(--teal-dark) }
-.card h3 { font-size: 1.18rem; color: var(--navy); margin-bottom: .55rem }
-.card p { color: var(--muted); font-size: .95rem; margin-bottom: 1rem }
-.card ul { list-style: none; color: var(--ink); font-size: .9rem }
-.card ul li { padding-left: 1.2rem; position: relative; margin-bottom: .3rem }
+.card .icon { width: 48px; height: 48px; border-radius: 12px; background: var(--bg-teal-soft); display: grid; place-items: center; margin-bottom: 1rem }
+.card .icon svg { width: 24px; height: 24px; stroke: var(--teal-dark) }
+.card h3 { font-size: 1.15rem; color: var(--navy); margin-bottom: .5rem }
+.card p { color: var(--muted); font-size: .9rem; margin-bottom: .8rem; line-height: 1.5 }
+.card ul { list-style: none; color: var(--ink); font-size: .85rem; margin-bottom: 1rem }
+.card ul li { padding-left: 1.1rem; position: relative; margin-bottom: .25rem }
 .card ul li::before { content: "—"; position: absolute; left: 0; color: var(--gold); font-weight: 700 }
-.card .card-link { font-weight: 700; font-size: .92rem; margin-top: auto }
+.card .card-link { font-weight: 700; font-size: .9rem; margin-top: auto }
+
+/* Services List */
+.services-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem }
+.service-item { display: flex; align-items: center; gap: 1rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem 1.5rem; transition: transform .25s, box-shadow .25s }
+.service-item:hover { transform: translateY(-2px); box-shadow: var(--shadow) }
+.service-icon { width: 40px; height: 40px; border-radius: 10px; background: var(--bg-teal-soft); display: grid; place-items: center; flex-shrink: 0 }
+.service-icon svg { width: 20px; height: 20px; stroke: var(--teal-dark) }
+.service-item span { font-size: 1rem; color: var(--navy); font-weight: 500 }
+
 .featured { margin-top: 2.5rem; background: var(--navy); border-radius: var(--radius); padding: 2.2rem; color: #fff }
 .featured h3 { font-size: 1.5rem; margin-bottom: 1.2rem }
 .chips { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none }

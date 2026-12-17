@@ -16,46 +16,21 @@ export default function Services() {
             <h2>Comprehensive Financial Solutions</h2>
             <p>From bookkeeping and tax planning to First Nation co-management and operational support, we deliver tailored solutions across industries.</p>
           </div>
-          <div className="cards">
+          <div className="services-list">
             {[
-              {
-                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="2" width="18" height="20" rx="2" ry="2" /><line x1="16" y1="2" x2="16" y2="6" /><line x1="8" y1="2" x2="8" y2="6" /><line x1="3" y1="10" x2="21" y2="10" /></svg>,
-                title: "Financial Management",
-                desc: "Tailored financial solutions for businesses—Bookkeeping, Reports, Budgeting, and Projections. Our meticulous approach ensures precision in financial management.",
-                items: ["Bookkeeping & record keeping", "Financial statements", "Strategic budgeting", "Financial projections", "Cash flow forecasts"]
-              },
-              {
-                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>,
-                title: "First Nation Management Services",
-                desc: "Specialized financial and management support—Co-Management, Reconciliation, Canada Reporting, Grant Writing, Budgeting, and Staff Training. First Nation communities receive dedicated expertise.",
-                items: ["Co-management strategies", "Account reconciliation", "ISC reporting", "Grant writing", "Budgeting & staff training"]
-              },
-              {
-                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>,
-                title: "Tax Services",
-                desc: "Comprehensive tax planning and management—Tax Planning, Returns Filing, and Tax Management. Tax Planning: Strategic tax planning for optimal outcomes.",
-                items: ["Strategic tax planning", "Returns filing", "Tax management", "Liability minimization", "Returns maximization"]
-              },
-              {
-                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><line x1="18" y1="20" x2="18" y2="4" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="6" y1="20" x2="6" y2="4" /></svg>,
-                title: "Business Consulting",
-                desc: "Holistic business advisory—Consulting, Advisory, Registration, and Risk Management services. Business Consulting: Tailored consultancy for optimal business growth.",
-                items: ["Business registration", "Risk management", "Strategic planning", "Compliance advisory", "Growth strategies"]
-              },
-              {
-                icon: <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg>,
-                title: "Operational Support Services",
-                desc: "Efficient operational solutions—Process Definition, Internal Control Evaluation, System Implementation, Training, and Accounting System Design. Process optimization for operational excellence.",
-                items: ["Process design", "Internal controls", "System implementation", "Training & support", "Accounting systems"]
-              }
-            ].map((c, i) => (
-              <section className="card reveal" key={c.title} style={{ animationDelay: `${i * 0.1}s` }}>
-                <div className="icon">{c.icon}</div>
-                <h3>{c.title}</h3>
-                <p>{c.desc}</p>
-                <ul>{c.items.map((it) => <li key={it}>{it}</li>)}</ul>
-                <a href="/contact" className="card-link">Learn more &rarr;</a>
-              </section>
+              "Bookkeeping & financial reports",
+              "Tax planning & returns filing",
+              "First Nation co-management",
+              "Business consulting & risk management",
+              "Operational support & systems",
+              "Strategic budgeting & projections"
+            ].map((service, i) => (
+              <div className="service-item reveal" key={service} style={{ animationDelay: `${i * 0.1}s` }}>
+                <div className="service-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" /><polyline points="22,4 12,14.01 9,11.01" /></svg>
+                </div>
+                <span>{service}</span>
+              </div>
             ))}
           </div>
         </div>
