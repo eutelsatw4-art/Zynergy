@@ -273,7 +273,21 @@ input:focus, select:focus, textarea:focus { border-color: var(--teal); outline: 
 /* CTA band button subtle glow */
 .cta-band .btn:hover { box-shadow: 0 0 20px rgba(14,124,123,.35) }
 
-/* Footer */
+/* Services Grid */
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem }
+.service-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 14px rgba(11,31,58,.04); transition: transform .25s, box-shadow .25s }
+.service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow) }
+.service-card-image { width: 100%; height: 200px; overflow: hidden }
+.service-card-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s ease }
+.service-card:hover .service-card-image img { transform: scale(1.05) }
+.service-card-body { padding: 1.5rem }
+.service-card-body h3 { color: var(--navy); font-size: 1.25rem; margin-bottom: .75rem }
+.service-card-body p { color: var(--muted); font-size: .95rem; margin-bottom: 1rem; line-height: 1.6 }
+.sub-service-list { list-style: none; padding: 0; margin: 0 }
+.sub-service-list li { padding: .85rem 0; border-bottom: 1px solid var(--line); color: var(--ink) }
+.sub-service-list li:last-child { border-bottom: none }
+.sub-service-list li strong { color: var(--navy); font-weight: 700; display: block; margin-bottom: .25rem }
+.sub-service-list li p { color: var(--muted); font-size: .9rem; margin: 0; line-height: 1.5 }
 .site-footer { background: var(--navy); color: #b9c8d9; margin-top: 0 }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.3fr; gap: 2.5rem; padding: 3.5rem 0 2.5rem }
 .site-footer h3 { color: #fff; font-size: 1.05rem; margin-bottom: 1rem }
@@ -285,6 +299,28 @@ input:focus, select:focus, textarea:focus { border-color: var(--teal); outline: 
 .newsletter-form button { border-radius: 0 999px 999px 0; border: 2px solid var(--gold); background: var(--gold); color: #141414; font-weight: 700; padding: .7rem 1.2rem; cursor: pointer }
 .newsletter-msg { font-size: .85rem; margin-top: .6rem; color: var(--gold-light) }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,.12); padding: 1.2rem 0; font-size: .88rem; display: flex; flex-wrap: wrap; gap: .5rem 2rem; justify-content: space-between }
+
+/* Director Grid */
+.director-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2.5rem }
+.director-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 14px rgba(11,31,58,.04); transition: transform .25s, box-shadow .25s }
+.director-card:hover { transform: translateY(-4px); box-shadow: var(--shadow) }
+.director-image { width: 100%; height: 260px; overflow: hidden }
+.director-image img { width: 100%; height: 100%; object-fit: cover }
+.director-body { padding: 1.75rem }
+.director-body h3 { color: var(--navy); font-size: 1.4rem; margin-bottom: .25rem }
+.director-role { color: var(--teal-dark); font-weight: 700; font-size: .95rem; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 1rem }
+.director-body p { color: var(--muted); font-size: .95rem; margin-bottom: 1.25rem; line-height: 1.7 }
+.director-contact { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; font-size: .9rem; color: var(--ink) }
+.director-skills { margin-top: 1rem }
+.skill-item { margin-bottom: .85rem }
+.skill-label { font-size: .88rem; color: var(--ink); font-weight: 600; margin-bottom: .35rem; display: block }
+.skill-bar { width: 100%; height: 6px; background: var(--bg-soft); border-radius: 3px; overflow: hidden; position: relative }
+.skill-progress { height: 100%; background: var(--gold); border-radius: 3px; width: 0; transition: width 1s ease }
+.skill-pct { position: absolute; right: 0; top: -1.5rem; font-size: .8rem; font-weight: 700; color: var(--navy) }
+
+@media (max-width: 680px) {
+  .director-contact { flex-direction: column; gap: .5rem }
+}
 
 /* Responsive */
 @media (max-width: 980px) {

@@ -9,11 +9,13 @@ import Contact from "./pages/Contact"
 import Privacy from "./pages/Privacy"
 import Consultation from "./pages/Consultation"
 import Support from "./pages/Support"
+import Directors from "./pages/Directors"
 
 const routes: Record<string, React.ComponentType> = {
   "/": Home,
   "/about": About,
   "/services": Services,
+  "/director": Directors,
   "/blog": Blog,
   "/contact": Contact,
   "/privacy": Privacy,
