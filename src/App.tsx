@@ -23,6 +23,18 @@ const routes: Record<string, React.ComponentType> = {
   "/support": Support,
 }
 
+const pageTitles: Record<string, string> = {
+  "/": "Zynergy Management Group - Financial Solutions for Businesses & First Nations",
+  "/about": "About Us - Zynergy Management Group",
+  "/services": "Our Services - Zynergy Management Group",
+  "/director": "Our Directors - Zynergy Management Group",
+  "/blog": "Blog - Zynergy Management Group",
+  "/contact": "Contact Us - Zynergy Management Group",
+  "/privacy": "Privacy Policy - Zynergy Management Group",
+  "/consultation": "Free Consultation - Zynergy Management Group",
+  "/support": "Support - Zynergy Management Group",
+}
+
 export default function App() {
   const [path, setPath] = useState(window.location.pathname)
 
@@ -52,6 +64,10 @@ export default function App() {
       obs.disconnect()
       clearTimeout(timeout)
     }
+  }, [path])
+
+  useEffect(() => {
+    document.title = pageTitles[path] || pageTitles["/"]
   }, [path])
 
   const navigate = (to: string) => {
