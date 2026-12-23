@@ -23,7 +23,6 @@ export default function About() {
           </div>
           <div className="about-images">
             <img className="rounded reveal" src="https://zynergymanagement.com/wp-content/uploads/2024/01/about-five.png" alt="Zynergy Management team meeting" />
-            <img className="rounded reveal" src="https://zynergymanagement.com/wp-content/uploads/2024/01/about-seven-1.png" alt="Zynergy Management office" />
           </div>
           <a href="/services" className="btn btn-sm">Explore Our Services &rarr;</a>
         </div>
@@ -55,7 +54,7 @@ export default function About() {
                 </div>
               ))}
             </div>
-            <img className="rounded reveal float" src="https://zynergymanagement.com/wp-content/uploads/2024/01/about-seven-1.png" alt="Zynergy Management office" />
+            <img className="reveal float" src="https://zynergymanagement.com/wp-content/uploads/2024/01/about-seven-1.png" alt="Zynergy Management office" style={{ borderRadius: "var(--radius)", boxShadow: "var(--shadow)", width: "100%", objectFit: "cover" }} />
           </div>
         </div>
       </section>
