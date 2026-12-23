@@ -35,24 +35,27 @@ export default function About() {
             <span className="kicker">Why People Choose Us?</span>
             <h2>Our Commitment to You</h2>
           </div>
-          <div className="why-grid">
-            {[
-              ["Expertise and Experience", "Choose us for our seasoned professionals with extensive expertise in accounting and finance. Our team brings years of experience, ensuring your financial matters are in capable hands."],
-              ["Reliable and Timely Reporting", "Rely on us for timely and accurate financial reporting. Our commitment to delivering reliable financial information ensures you have the insights you need to make informed decisions for your business."],
-              ["Personalized Client Service", "We prioritize our clients. Choosing us means selecting a partner dedicated to your success. We prioritize building strong client relationships, providing you with the attention and support you deserve."],
-              ["Compliance and Accuracy", "Rest easy knowing that compliance and accuracy are our top priorities. Our team is well-versed in the latest regulations, ensuring that your financial matters are handled with precision and in accordance with the law."],
-              ["Cost-Effective Solutions", "Partner with us to benefit from cost-effective accounting and finance solutions. We offer value for your investment, helping you optimize your financial processes without breaking the bank."],
-              ["Scalability", "Choose our services for their scalability. Whether you're a startup or a well-established enterprise, our solutions can scale to accommodate your evolving financial needs."],
-              ["Transparent Communication", "Opt for transparent communication at every step. We believe in keeping our clients informed and engaged, fostering a transparent and collaborative relationship."],
-              ["Continuous Support", "Our commitment to your success doesn't end with services rendered. Choose us for continuous support and guidance, building a lasting partnership that evolves with your changing financial needs."],
-              ["Cutting-edge Technology", "Stay ahead with our cutting-edge technology solutions. We leverage the latest advancements to provide efficient, accurate, and secure financial services, giving you peace of mind."],
-              ["Client Success Stories", "Explore our success stories to see why clients choose us. Real-world examples of how we've helped businesses succeed in their financial endeavors can give you confidence in our capabilities."],
-            ].map(([t, d]) => (
-              <div className="why-item" key={t}>
-                <h3>{t}</h3>
-                <p>{d}</p>
-              </div>
-            ))}
+          <div className="split">
+            <div className="why-grid">
+              {[
+                ["Expertise and Experience", "Choose us for our seasoned professionals with extensive expertise in accounting and finance. Our team brings years of experience, ensuring your financial matters are in capable hands."],
+                ["Reliable and Timely Reporting", "Rely on us for timely and accurate financial reporting. Our commitment to delivering reliable financial information ensures you have the insights you need to make informed decisions for your business."],
+                ["Personalized Client Service", "We prioritize our clients. Choosing us means selecting a partner dedicated to your success. We prioritize building strong client relationships, providing you with the attention and support you deserve."],
+                ["Compliance and Accuracy", "Rest easy knowing that compliance and accuracy are our top priorities. Our team is well-versed in the latest regulations, ensuring that your financial matters are handled with precision and in accordance with the law."],
+                ["Cost-Effective Solutions", "Partner with us to benefit from cost-effective accounting and finance solutions. We offer value for your investment, helping you optimize your financial processes without breaking the bank."],
+                ["Scalability", "Choose our services for their scalability. Whether you're a startup or a well-established enterprise, our solutions can scale to accommodate your evolving financial needs."],
+                ["Transparent Communication", "Opt for transparent communication at every step. We believe in keeping our clients informed and engaged, fostering a transparent and collaborative relationship."],
+                ["Continuous Support", "Our commitment to your success doesn't end with services rendered. Choose us for continuous support and guidance, building a lasting partnership that evolves with your changing financial needs."],
+                ["Cutting-edge Technology", "Stay ahead with our cutting-edge technology solutions. We leverage the latest advancements to provide efficient, accurate, and secure financial services, giving you peace of mind."],
+                ["Client Success Stories", "Explore our success stories to see why clients choose us. Real-world examples of how we've helped businesses succeed in their financial endeavors can give you confidence in our capabilities."],
+              ].map(([t, d]) => (
+                <div className="why-item" key={t}>
+                  <h3>{t}</h3>
+                  <p>{d}</p>
+                </div>
+              ))}
+            </div>
+            <img className="rounded reveal float" src="https://zynergymanagement.com/wp-content/uploads/2024/01/about-seven-1.png" alt="Zynergy Management office" />
           </div>
         </div>
       </section>

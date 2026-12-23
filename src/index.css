@@ -214,7 +214,7 @@ a:hover, a:focus { text-decoration: underline }
 .step p { color: var(--muted); font-size: .93rem }
 
 /* Why grid */
-.why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem }
+.why-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem }
 .why-item { border-top: 3px solid var(--gold); background: #fff; border-radius: 0 0 var(--radius) var(--radius); padding: 1.6rem; border-inline: 1px solid var(--line); border-bottom: 1px solid var(--line) }
 .why-item h3 { color: var(--navy); margin-bottom: .5rem; font-size: 1.05rem }
 .why-item p { color: var(--muted); font-size: .93rem }
