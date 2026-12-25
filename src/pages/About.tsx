@@ -1,3 +1,6 @@
+import david from "../assets/images/david-1.jpg"
+import samson from "../assets/images/samson-1.jpg"
+
 export default function About() {
   return (
     <>
@@ -67,7 +70,7 @@ export default function About() {
           </div>
           <div className="team-grid">
             <div className="member reveal">
-              <img src="https://zynergymanagement.com/wp-content/uploads/2017/08/david-1.jpg" alt="David Adewuyi" />
+              <img src={david} alt="David Adewuyi" />
               <div className="member-body">
                 <h3>David Adewuyi</h3>
                 <div className="member-role">Director of Finance</div>
@@ -75,7 +78,7 @@ export default function About() {
               </div>
             </div>
             <div className="member reveal">
-              <img src="https://zynergymanagement.com/wp-content/uploads/2017/08/samson-1.jpg" alt="Samson Omotosho" />
+              <img src={samson} alt="Samson Omotosho" />
               <div className="member-body">
                 <h3>Samson Omotosho</h3>
                 <div className="member-role">Director of Operations</div>
