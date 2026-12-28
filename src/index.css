@@ -222,7 +222,7 @@ a:hover, a:focus { text-decoration: underline }
 /* Team */
 .team-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2rem; max-width: 900px }
 .member { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 14px rgba(11,31,58,.04) }
-.member img { width: 100%; aspect-ratio: 4/3; object-fit: cover }
+.member img { width: 100%; aspect-ratio: 3/4; object-fit: contain; object-position: top; background: var(--bg-soft) }
 .member-body { padding: 1.6rem }
 .member-body h3 { color: var(--navy); font-size: 1.25rem }
 .member-role { color: var(--teal-dark); font-weight: 700; font-size: .85rem; text-transform: uppercase; letter-spacing: .08em; margin-bottom: .6rem }
@@ -311,8 +311,8 @@ input:focus, select:focus, textarea:focus { border-color: var(--teal); outline: 
 .director-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 2.5rem }
 .director-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 14px rgba(11,31,58,.04); transition: transform .25s, box-shadow .25s }
 .director-card:hover { transform: translateY(-4px); box-shadow: var(--shadow) }
-.director-image { width: 100%; height: 260px; overflow: hidden }
-.director-image img { width: 100%; height: 100%; object-fit: cover }
+.director-image { width: 100%; height: 340px; overflow: hidden }
+.director-image img { width: 100%; height: 100%; object-fit: contain; object-position: top; background: var(--bg-soft) }
 .director-body { padding: 1.75rem }
 .director-body h3 { color: var(--navy); font-size: 1.4rem; margin-bottom: .25rem }
 .director-role { color: var(--teal-dark); font-weight: 700; font-size: .95rem; text-transform: uppercase; letter-spacing: .08em; margin-bottom: 1rem }
